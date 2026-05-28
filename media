@@ -1,0 +1,26 @@
+// 1. Criando o array com 5 notas
+let notas = [6, 8, 7, 9, 10];
+
+// 2. Criando a variável soma
+let soma = 0;
+
+// 3. Usando um laço for para somar as notas
+for (let nota of notas) {
+    soma += nota; // soma = soma + nota
+}
+
+// 4. Calculando a média
+let media = soma / notas.length;
+
+// 5. Criando um contador para verificar notas maiores que 7
+let acimaDeSete = 0;
+
+for (let nota of notas) {
+    if (nota > 7) {
+        acimaDeSete++;
+    }
+}
+
+// 6. Exibindo os resultados no console
+console.log("Média das notas:", media);
+console.log("Quantidade de notas acima de 7:", acimaDeSete);
